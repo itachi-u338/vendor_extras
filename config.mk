@@ -162,8 +162,7 @@ PRODUCT_PACKAGES += \
     ImmersiveNavigationOverlay
 
 PRODUCT_PACKAGES += \
-    SwitchSmile \
-    NOSAtmosphereEffect
+    SwitchSmile
 
 # QS
 PRODUCT_PACKAGES += \
